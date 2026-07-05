@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "joint_30",
+      "label": "joint",
+      "pos": [
+        759.5,
+        328.5
+      ],
+      "node_size": "20",
+      "node_sahpe": "o"
+    },
+    {
+      "id": "well_1",
+      "label": "well",
+      "pos": [
+        758.5,
+        588.0
+      ],
+      "node_size": "50",
+      "node_sahpe": "^"
+    },
+    {
+      "id": "joint_61",
+      "label": "joint",
+      "pos": [
+        657.5,
+        536.5
+      ],
+      "node_size": "20",
+      "node_sahpe": "o"
+    },
+    {
+      "id": "well_2",
+      "label": "well",
+      "pos": [
+        656.5,
+        588.0
+      ],
+      "node_size": "50",
+      "node_sahpe": "^"
+    },
+    {
+      "id": "joint_53",
+      "label": "joint",
+      "pos": [
+        657.5,
+        484.5
+      ],
+      "node_size": "20",
+      "node_sahpe": "o"
+    },
+    {
+      "id": "sep_1",
+      "label": "sep",
+      "pos": [
+        1067.5,
+        486.0
+      ],
+      "node_size": "50",
+      "node_sahpe": "X"
+    },
+    {
+      "id": "joint_1",
+      "label": "joint",
+      "pos": [
+        249.5,
+        172.5
+      ],
+      "node_size": "20",
+      "node_sahpe": "o"
+    },
+    {
+      "id": "sep_2",
+      "label": "sep",
+      "pos": [
+        148.5,
+        174.0
+      ],
+      "node_size": "50",
+      "node_sahpe": "X"
+    },
+    {
+      "id": "joint_16",
+      "label": "joint",
+      "pos": [
+        963.5,
+        224.5
+      ],
+      "node_size": "20",
+      "node_sahpe": "o"
+    },
+    {
+      "id": "sep_3",
+      "label": "sep",
+      "pos": [
+        964.5,
+        122.0
+      ],
+      "node_size": "50",
+      "node_sahpe": "X"
+    }
+  ],
+  "links": [
+    {
+      "source": "well_1",
+      "target": "joint_30"
+    },
+    {
+      "source": "well_2",
+      "target": "joint_61"
+    },
+    {
+      "source": "joint_53",
+      "target": "sep_1"
+    },
+    {
+      "source": "joint_1",
+      "target": "sep_2"
+    },
+    {
+      "source": "joint_16",
+      "target": "sep_3"
+    },
+    {
+      "source": "joint_1",
+      "target": "joint_16"
+    },
+    {
+      "source": "joint_16",
+      "target": "joint_30"
+    },
+    {
+      "source": "joint_30",
+      "target": "joint_53"
+    },
+    {
+      "source": "joint_53",
+      "target": "joint_61"
+    }
+  ]
+}
